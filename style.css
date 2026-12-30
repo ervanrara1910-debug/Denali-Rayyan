@@ -354,3 +354,5 @@ footer a:hover {
   bottom: 88px; /* naik di atas bottom nav */
   z-index: 50;
 }
+.page-section { display: none !important; }
+.page-section.is-active { display: block !important; }
