@@ -321,8 +321,36 @@ footer a:hover {
   display: block;
   width: 100%;
   height: auto;
+
+  
   max-width: 100%;
   object-fit: contain;
   border-radius: 0.5rem;
 }
 
+.page-section {
+  display: none;
+  min-height: calc(100dvh - 72px);
+  padding: 20px 16px 96px;
+  box-sizing: border-box;
+}
+
+.page-section.is-active {
+  display: block;
+}
+
+.bottom-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 72px;
+  z-index: 40;
+}
+
+.floating-audio-btn {
+  position: fixed;
+  right: 16px;
+  bottom: 88px; /* naik di atas bottom nav */
+  z-index: 50;
+}
