@@ -506,6 +506,29 @@
     const inputNama = document.getElementById('nama');
     if (inputNama && nama) inputNama.value = nama;
   </script>
+
+  <!-- semua konten halaman & bottom nav di atas sini -->
+
+  <script>
+    const navItems = document.querySelectorAll('[data-target]');
+    const sections = document.querySelectorAll('.page-section');
+
+    function showPage(targetId) {
+      sections.forEach((sec) => {
+        sec.classList.toggle('is-active', sec.id === targetId);
+      });
+      navItems.forEach((btn) => {
+        btn.classList.toggle('is-active', btn.dataset.target === targetId);
+      });
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    navItems.forEach((btn) => {
+      btn.addEventListener('click', () => showPage(btn.dataset.target));
+    });
+  </script>
+</body>
+</html>
 </body>
 
 </html>
